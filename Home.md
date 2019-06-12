@@ -94,7 +94,7 @@ count(lliga/jornada/partit/equip[@juga="local" and nom="Verds"])
 
 ---
 
-Activitat 3
+# Activitat 3
 
 ---
 
