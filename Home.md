@@ -147,6 +147,6 @@ absoluta
 
 # Feu els següents exercicis:
 
-![Pàgina mclibre](http://www.mclibre.org/consultar/xml/ejercicios/xpath.html)
+[Pàgina mclibre](http://www.mclibre.org/consultar/xml/ejercicios/xpath.html)
 
 ---
